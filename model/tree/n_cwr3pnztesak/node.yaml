@@ -1,0 +1,7 @@
+id: n_cwr3pnztesak
+kind: net:actor
+title: Андрей
+description: 'The passport of Андрей: their public ID and contract on the network, the one entry point for relations with them. Connectors of others attach here; private connectors inside lead to their other models.'
+attrs:
+  actorKind: individual
+  passport: true

@@ -1,0 +1,7 @@
+id: n_c3r01vus30bc
+kind: net:interface
+title: Network
+description: 'The door the network reads this passport through: the public contract of the person.'
+attrs:
+  allows: read
+  side: a

@@ -1,0 +1,8 @@
+id: n_qy40o38dfotx
+kind: core:goal
+title: Effective work
+description: The person does their work effectively and manages their affairs with the network and its studio.
+attrs:
+  metric: Share of the affairs of the person drawn in their models that reach done
+  statement: The affairs of the person are drawn in their models and move to done
+  target: Grows from month to month

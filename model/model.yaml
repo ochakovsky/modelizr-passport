@@ -1,0 +1,2 @@
+packs:
+  - { id: core, version: 0.4.0 }
